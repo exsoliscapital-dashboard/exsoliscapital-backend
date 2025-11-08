@@ -1,0 +1,32 @@
+print("🤔 BESLIS OP BASIS VAN RESULTATEN:")
+print("=================================")
+
+print("🎯 BESLISSINGS MATRIX:")
+print("1. ✅ Als win rate > 55% en trades > 50 → PAPER TRADING")
+print("2. ✅ Als win rate 45-55% en trades > 30 → KLEINE AANPASSINGEN")
+print("3. ❌ Als win rate < 45% of trades < 20 → FUNDAMENTELE REVISIE")
+
+print("\n📊 CRITERIA VOOR SUCCES:")
+print("   - Minimaal 50 trades per maand")
+print("   - Win rate van 55% of hoger") 
+print("   - Profit factor van 1.8 of hoger")
+print("   - Positieve totale winst")
+
+print("\n🚀 ALS SUCCESVOL:")
+print("   Start PAPER TRADING met €1000 virtueel")
+print("   Trade 2 weken met de strategie")
+print("   Analyseer dagelijkse performance")
+print("   Ga dan LIVE met €5-€10 per trade")
+
+print("\n🔧 ALS NIET SUCCESVOL:")
+print("   Test verschillende timeframes (1m, 3m, 5m, 15m)")
+print("   Pas entry voorwaarden aan (minder streng)")
+print("   Voeg meer trading pairs toe")
+print("   Test verschillende stop-loss/take-profit levels")
+
+print("\n💡 TIPS VOOR SUCCES:")
+print("   - Focus op 1-2 pairs (BTC/ETH)")
+print("   - Gebruik 1m of 5m timeframe voor scalping")
+print("   - Start met kleine bedragen (€5 per trade)")
+print("   - Houd emoties buiten trading")
+print("   - Wees consistent met de strategy")

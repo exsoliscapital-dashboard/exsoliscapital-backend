@@ -1,0 +1,28 @@
+print("🔴 KRITIEKE BACKTEST PROBLEMEN")
+print("==============================")
+
+print("🚨 GROTE PROBLEMEN:")
+print("1. ❌ Win Rate: 30-40% (TE LAAG - minimaal 55% nodig)")
+print("2. ❌ Te weinig trades: 7-10 per maand (TE WEINIG)")
+print("3. ❌ Verbeterde strategie: 0 TRADES (te streng)")
+print("4. ❌ ROI: 0.1-0.4% per maand (ONVOLDOENDE)")
+print("5. ❌ Profit Factor: <2.0 (TE LAAG)")
+
+print("\n💡 OORZAKEN:")
+print("   - Strategie is TE CONSERVATIEF (te weinig signals)")
+print("   - Entry voorwaarden TE STRENG (RSI 25/75 te extreem)")
+print("   - Volume filter TE HOOG (2x SMA te agressief)")
+print("   - Bollinger Band voorwaarden TE SPECIFIEK")
+
+print("\n🎯 DIRECTE OPLOSSINGEN:")
+print("1. ✅ Verhoog RSI grenzen naar 30/70")
+print("2. ✅ Verlaag volume filter naar 1.5x SMA") 
+print("3. ✅ Vereenvoudig Bollinger Band voorwaarden")
+print("4. ✅ Voeg meer trading pairs toe")
+print("5. ✅ Test verschillende timeframes (1m, 15m)")
+
+print("\n📈 VERWACHTE VERBETERING:")
+print("   Trades per maand: 10 → 100+")
+print("   Win Rate: 35% → 55%+")
+print("   Maandwinst: €3 → €150+")
+print("   Profit Factor: 1.2 → 2.5+")

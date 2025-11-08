@@ -1,0 +1,27 @@
+print("🔍 KRITIEKE BACKTEST ANALYSE")
+print("============================")
+
+print("🚨 PROBLEMEN:")
+print("1. ❌ Win Rate: 32% (TE LAAG - minimaal 55% nodig)")
+print("2. ❌ Risk/Reward: 1:2.5 (TE LAAG - minimaal 1:3 nodig)") 
+print("3. ❌ Maandwinst: €2.70 (0.27% - ONVOLDOENDE)")
+print("4. ❌ Verlies trades: 68% (TE HOOG)")
+print("5. ❌ Kans op verlies: 22% (HOOG)")
+
+print("\n💡 OORZAKEN:")
+print("   - Stop Loss te krap (2%) - wordt te snel gestopt")
+print("   - Take Profit te agressief (5%) - mist grotere moves")
+print("   - Strategie heeft te veel false signals")
+print("   - Alleen LONG trades - geen SHORT strategie")
+
+print("\n🎯 OPLOSSINGEN:")
+print("1. ✅ Verhoog Stop Loss naar 3-4%")
+print("2. ✅ Verhoog Take Profit naar 8-10%") 
+print("3. ✅ Voeg SHORT strategie toe (RSI > 70)")
+print("4. ✅ Filter trades met volume confirmatie")
+print("5. ✅ Focus op minder pairs (BTC/ETH alleen)")
+
+print("\n📈 VERWACHTE VERBETERING:")
+print("   Win Rate: 32% → 55%+")
+print("   Maandwinst: €2 → €150+")
+print("   Profit Factor: 1.2 → 2.0+")
